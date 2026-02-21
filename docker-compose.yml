@@ -1,0 +1,17 @@
+services:
+  postgresdb:
+    image: postgres
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: libreria
+    ports:
+      - "5432:5432"
+
+  mongodb:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: libreria
+    ports:
+      - "27018:27017"
